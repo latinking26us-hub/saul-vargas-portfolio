@@ -20,7 +20,7 @@ Cada proyecto indica su etapa y alcance. Las ilustraciones son conceptuales; no 
 
 La publicación incluye únicamente HTML, CSS, JavaScript, recursos gráficos públicos y esta documentación. No contiene bases de datos, información de clientes, credenciales, configuraciones de servidores, código de facturación ni historial interno de VARPAL.
 
-Los enlaces de VARPAL llevan a páginas públicas. La dirección de contacto es la que aparece en el portafolio. El formulario prepara un correo en la aplicación del visitante: no envía mensajes automáticamente, no guarda solicitudes y no requiere claves de API. Chati funciona como guía de navegación, no como chat de IA.
+Los enlaces de VARPAL llevan a páginas públicas. La dirección de contacto es la que aparece en el portafolio. El formulario prepara un correo en la aplicación del visitante: no envía mensajes automáticamente, no guarda solicitudes y no requiere claves de API. El duelo ilustrado Codex × Claude tiene tres retos, respuestas preparadas en español e inglés, ganador al azar y revancha. Funciona completamente en el navegador, sin consumir APIs ni tokens; es una animación, no una comparación real de velocidad. Respeta la preferencia de movimiento reducido.
 
 ## Ejecutar localmente
 
@@ -40,6 +40,8 @@ dist/
   styles.css       Estilos base y diseño adaptable
   apple.css        Dirección visual clara, tipografía y composición
   app.js           Idiomas, filtros, guía y preparación del correo
+  duel.css         Personajes y animación de la competición
+  duel.js          Simulación local y revancha
   robots.txt
   assets/          Recursos gráficos públicos
 docs/preview.jpg   Captura de la página pública

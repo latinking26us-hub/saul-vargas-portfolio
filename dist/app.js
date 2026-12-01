@@ -16,6 +16,7 @@
     document.querySelectorAll('option[data-es]').forEach(option => { option.textContent = option.dataset[language]; });
     document.querySelector('#contact-status').textContent = '';
     countProjects();
+    window.dispatchEvent(new Event('portfolio:language'));
     try { localStorage.setItem('saul-portfolio-lang', language); } catch (_) { /* Storage is optional. */ }
   }
   document.querySelectorAll('[data-lang-button]').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.langButton)));
@@ -27,11 +28,13 @@
   }));
   const guideToggle = document.querySelector('#guide-toggle');
   const guidePanel = document.querySelector('#guide-panel');
-  function closeGuide() { guidePanel.hidden = true; guideToggle.setAttribute('aria-expanded','false'); }
+  function closeGuide() { guidePanel.hidden = true; guideToggle.setAttribute('aria-expanded','false'); window.dispatchEvent(new Event('portfolio:guideclose')); }
   guideToggle.addEventListener('click', () => {
-    guidePanel.hidden = !guidePanel.hidden;
-    guideToggle.setAttribute('aria-expanded', String(!guidePanel.hidden));
+    if (!guidePanel.hidden) { closeGuide(); return; }
+    guidePanel.hidden = false;
+    guideToggle.setAttribute('aria-expanded', 'true');
   });
+  document.querySelector('#guide-close').addEventListener('click', () => { closeGuide(); guideToggle.focus(); });
   guidePanel.querySelectorAll('a').forEach(link => link.addEventListener('click', closeGuide));
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && !guidePanel.hidden) { closeGuide(); guideToggle.focus(); } });
   document.addEventListener('click', event => { if (!event.target.closest('.guide')) closeGuide(); });
