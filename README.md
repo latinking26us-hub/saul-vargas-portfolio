@@ -9,12 +9,13 @@ Portafolio profesional bilingüe, desarrollado con Codex y Claude, que presenta 
 ## Qué puedes ver
 
 - **VARPAL:** presentación de flujos de logística y enlaces a registro de casillero y calculadora públicos.
+- **VPPeptidesLab:** diseño web bilingüe con catálogo y consulta de documentación pública, presentado como caso de experiencia web.
 - **SEO local:** organización de información y páginas locales de servicios.
 - **Dimensionado:** prototipo de visión por computadora y balanza, en desarrollo.
 - **Familia:** proyecto privado de responsabilidades y revisión parental, en desarrollo.
 - **Nexo Voice:** herramienta local de activación por voz; versión pública en preparación.
 
-Cada proyecto indica su etapa y alcance. Las ilustraciones son conceptuales; no son capturas de datos operativos. Este repositorio contiene el código de la web de presentación, no el código interno de los proyectos descritos.
+Cada proyecto indica su etapa y alcance. Las ilustraciones son conceptuales; VPPeptidesLab incluye una captura de su web pública. No hay capturas de datos operativos privados. Este repositorio contiene el código de la web de presentación, no el código interno de los proyectos descritos.
 
 ## Privacidad y alcance
 
@@ -58,3 +59,7 @@ A bilingual professional portfolio by Saúl Vargas, developed with Codex and Cla
 ## Autoría y licencia
 
 © 2026 Saúl Vargas. Repositorio público para mostrar el trabajo realizado. Todavía no se ha elegido una licencia de código abierto; no se concede aquí una licencia MIT ni se atribuye a terceros una afiliación oficial. Codex y Claude son herramientas utilizadas en el desarrollo. Proyecto independiente de OpenAI y Anthropic.
+
+## SEO e idiomas
+
+Español en `/` e inglés en `/en/`, con canonical propio, hreflang recíproco, metadatos sociales, sitemap y JSON-LD de persona, sitio y proyectos. Las preguntas frecuentes describen el alcance y contacto. Edita `dist/index.html` y ejecuta `python scripts/build-locales.py`; valida con `python scripts/check-site.py`. Consulta [la revisión](docs/seo-review.md).

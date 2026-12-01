@@ -3,7 +3,7 @@
   let language = 'es';
   let activeFilter = 'all';
   const cards = [...document.querySelectorAll('[data-category]')];
-  const labels = {es: {count: 'proyectos visibles', title: 'Saúl Vargas — IA aplicada, automatización y proyectos', description: 'Saúl Vargas: proyectos de IA aplicada, automatización y herramientas bilingües desarrolladas con Codex y Claude. Doral · Miami.'}, en: {count: 'projects shown', title: 'Saúl Vargas — Applied AI, automation & projects', description: 'Saúl Vargas: applied AI projects, automation and bilingual tools developed with Codex and Claude. Doral · Miami.'}};
+  const labels = {es: {count: 'proyectos visibles', title: "Saúl Vargas — Diseño web, IA y automatización en Miami", description: "Diseño web bilingüe, automatización e IA aplicada con Saúl Vargas en Doral y Miami. Explora VARPAL, VPPeptidesLab y prototipos con Codex y Claude."}, en: {count: 'projects shown', title: "Saúl Vargas — Web design, AI & automation in Miami", description: "Bilingual web design, automation and applied AI with Saúl Vargas in Doral and Miami. Explore VARPAL, VPPeptidesLab and Codex and Claude prototypes."}};
   function countProjects() {
     document.querySelector('#filter-status').textContent = `${cards.filter(card => !card.hidden).length} ${labels[language].count}`;
   }
@@ -12,14 +12,12 @@
     document.documentElement.lang = language;
     document.title = labels[language].title;
     document.querySelector('meta[name="description"]').content = labels[language].description;
-    document.querySelectorAll('[data-lang-button]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.langButton === language)));
     document.querySelectorAll('option[data-es]').forEach(option => { option.textContent = option.dataset[language]; });
     document.querySelector('#contact-status').textContent = '';
     countProjects();
     window.dispatchEvent(new Event('portfolio:language'));
-    try { localStorage.setItem('saul-portfolio-lang', language); } catch (_) { /* Storage is optional. */ }
+
   }
-  document.querySelectorAll('[data-lang-button]').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.langButton)));
   document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {
     activeFilter = button.dataset.filter;
     cards.forEach(card => { card.hidden = activeFilter !== 'all' && card.dataset.category !== activeFilter; });
@@ -50,7 +48,5 @@
     document.querySelector('#contact-status').textContent = language === 'es' ? 'Mensaje preparado. Si no se abre tu correo, escribe directamente a info@saulvargas.net. Aún no se ha enviado ningún mensaje.' : 'Message prepared. If your email app does not open, write directly to info@saulvargas.net. No message has been sent yet.';
   });
   document.querySelector('#brief').addEventListener('input', event => event.target.setCustomValidity(''));
-  let initial = 'es';
-  try { initial = localStorage.getItem('saul-portfolio-lang') || (navigator.language.toLowerCase().startsWith('es') ? 'es' : 'en'); } catch (_) { /* Keep Spanish fallback. */ }
-  setLanguage(initial);
+  setLanguage(document.documentElement.lang);
 })();
