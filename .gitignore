@@ -1,0 +1,20 @@
+# Keep operational files, local configuration and runtime data out of this showcase.
+.openai/
+.sites*/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.db
+*.sql
+*.log
+*.tar*
+*.zip
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
