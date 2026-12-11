@@ -54,6 +54,12 @@ La expansión SaaS contempla marca propia, configuración por empresa, permisos 
 
 [Explorar plataforma y SaaS](https://saul-vargas-codex.latinking26us.chatgpt.site/#courier-saas)
 
+## Envíos nacionales, cobro y automatización integrada
+
+El flujo conecta solicitud nacional en Estados Unidos, cotización, cobro directo y emisión de etiqueta tras verificar el pago. La recepción por escaneo, notificaciones y seguimiento enlazan el paquete con la operación de Miami y su envío internacional a Venezuela. Incluye controles de pago y atención de excepciones; no se afirma que cada operación financiera sea autónoma.
+
+Esta integración forma parte de la experiencia de VARPAL que se busca extender mediante el SaaS para otros couriers. [Ver formulario público](https://varpalcorp.com/solicitar-envio-nacional) · [Ver el flujo en el portafolio](https://saul-vargas-codex.latinking26us.chatgpt.site/#national-shipping).
+
 ## Qué puedes ver
 
 - **VARPAL:** presentación de flujos de logística y enlaces a registro de casillero y calculadora públicos.
