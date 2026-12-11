@@ -1,0 +1,11 @@
+/* Introduction video: native controls, no autoplay or external embeds. */
+.presentation{display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:center;border-bottom:1px solid var(--line);scroll-margin-top:100px}
+.presentation-copy>p:not(.eyebrow){max-width:540px;line-height:1.65;color:var(--muted);font-size:1.1rem}
+.presentation-copy .eyebrow{color:var(--blue);font-size:.875rem;font-weight:600;letter-spacing:.08em}
+.presentation-copy .presentation-note{font-size:.9375rem!important;margin:24px 0}
+.presentation-copy .presentation-meta{font-size:.875rem!important;margin-top:12px}
+.presentation-player{margin:0;justify-self:center;width:min(100%,320px)}
+.presentation-player video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#17171b;border-radius:24px;box-shadow:0 24px 60px #163d6926}
+.presentation-player figcaption{text-align:center;font-size:.875rem;color:var(--muted);margin-top:14px}
+.hero-actions{flex-wrap:wrap}
+@media(max-width:760px){.presentation{grid-template-columns:1fr;gap:30px;scroll-margin-top:150px}.presentation-copy h2{font-size:2.4rem}.presentation-player{width:min(100%,300px)}}

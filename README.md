@@ -1,10 +1,46 @@
 # Saúl Vargas — IA aplicada y automatización
 
-Portafolio profesional bilingüe, desarrollado con Codex y Claude, que presenta proyectos de automatización, herramientas digitales y trabajo comunitario.
+**Experiencia de negocio desde 2009. Tecnología para resolver tareas reales.**
+
+Soy Saúl Vargas, cofundador de VARPAL e instructor y voluntario de CERT en Florida. Desarrollo herramientas de logística, visión, voz y automatización a partir de necesidades que conozco de primera mano. Trabajo en español e inglés, con apoyo de Codex y Claude.
+
+La operación familiar de VARPAL comenzó en 2009 con María Elena Palencia; la entidad actual se registró en 2025. Esa trayectoria empresarial guía los proyectos tecnológicos que presentamos aquí. [Nuestra historia](https://varpalcorp.com/sobre-nosotros).
 
 **[Visitar la página pública](https://saul-vargas-codex.latinking26us.chatgpt.site)** · [Perfil GitHub](https://github.com/latinking26us-hub)
 
 ![Vista del portafolio](docs/preview.jpg)
+
+## Del problema cotidiano a una herramienta comprobable
+
+| Proyecto | Lo construido | Siguiente evidencia |
+|---|---|---|
+| **VARPAL** | Experiencia pública de casillero, cotización y herramientas de operación logística | Validación de los flujos e integraciones pendientes |
+| **Recepción con visión local** | Estación física con cámara, profundidad, balanza y trabajo de OCR/códigos | Precisión de lectura, latencia y estabilidad en cajas y sobres |
+| **Nexo Voice** | Versión inicial local con reconocimiento de una frase en español y activación de un atajo | Fiabilidad con distintos micrófonos y versión pública |
+| **Familia** | Aplicación privada en desarrollo para responsabilidades y revisión parental | Validación de uso móvil y permisos |
+| **Web bilingüe y SEO** | Sitios publicados y organización de catálogos e información | Medición de utilidad y navegación |
+
+### Cómo estamos trabajando la recepción
+
+**Etiqueta dedicada → foto del paquete → OCR y códigos → revisión de la recepción.**
+
+La identificación de destinatarios y las medidas siguen en validación. El port Linux/Jetson aún no está demostrado. Queremos registrar resultados reproducibles con etiquetas sintéticas, preservando la información de clientes.
+
+### Experiencia que también se comparte
+
+Mi actividad como instructor y voluntario CERT incluye formación y despliegues comunitarios, entre ellos Perry / Keaton Beach en noviembre de 2024. Esta experiencia inspira la propuesta de talleres prácticos de IA para pequeños negocios. Los talleres de IA son una iniciativa por desarrollar; CERT no patrocina estos proyectos.
+
+### Colaborar en el siguiente paso
+
+Buscamos **hardware de evaluación, apoyo técnico y financiación** vinculados a un caso de prueba, métricas y entregables acordados. Las prioridades son documentar un baseline, probar compatibilidad y preparar demostraciones con datos sintéticos. No presentamos metas como resultados ya obtenidos.
+
+La asistencia documental para seguros de salud/vida y servicios financieros pertenece a la hoja de ruta futura y aún no ha comenzado. Su desarrollo depende de recursos y validación.
+
+[Conversar sobre colaboración](mailto:info@saulvargas.net) · [Ver el caso de recepción](https://saul-vargas-codex.latinking26us.chatgpt.site/#reception-case) · [Conocer la trayectoria](https://saul-vargas-codex.latinking26us.chatgpt.site/#track-record)
+
+### English overview
+
+I’m Saúl Vargas, VARPAL co-founder and a CERT instructor and volunteer in Florida. Our family logistics operation started in 2009; the current entity was registered in 2025. I build practical logistics, vision, voice and automation tools with AI-assisted development. We seek evaluation hardware, technical support and funding tied to defined milestones and reproducible evidence. The parcel station is under validation, and Linux/Jetson compatibility is not yet demonstrated. Insurance and financial document tools remain future plans.
 
 ## Qué puedes ver
 
