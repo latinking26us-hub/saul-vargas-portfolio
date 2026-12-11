@@ -42,6 +42,18 @@ La asistencia documental para seguros de salud/vida y servicios financieros pert
 
 I’m Saúl Vargas, VARPAL co-founder and a CERT instructor and volunteer in Florida. Our family logistics operation started in 2009; the current entity was registered in 2025. I build practical logistics, vision, voice and automation tools with AI-assisted development. We seek evaluation hardware, technical support and funding tied to defined milestones and reproducible evidence. The parcel station is under validation, and Linux/Jetson compatibility is not yet demonstrated. Insurance and financial document tools remain future plans.
 
+## Plataforma logística y SaaS para otras empresas
+
+El desarrollo de VARPAL abarca recepción y registros de almacén, casilleros, inventario, prealertas, cotizaciones, seguimiento, portal de clientes, facturación e integraciones de comunicación. El estado de cada módulo se valida por separado.
+
+**Del Valle Courier** es un caso de portal adaptado con acceso, resumen, clientes, envíos, etiquetas y pagos. La entrega documentada es una demo con pruebas de interfaz y datos ficticios; quedan pendientes las integraciones operativas con VARPAL Core. No se presenta como un servicio SaaS contratado o desplegado.
+
+La expansión SaaS contempla marca propia, configuración por empresa, permisos y separación de datos. El próximo paso es validar un piloto integrado de extremo a extremo. Suscripciones y alta autoservicio son evolución prevista.
+
+**Volumen y peso de carga:** el prototipo combina cámara y profundidad para estimar dimensiones/volumen, y balanza para obtener peso. Busca unir esas medidas con captura de etiqueta, foto del paquete, OCR y registro en la plataforma. La precisión dimensional sigue en validación.
+
+[Explorar plataforma y SaaS](https://saul-vargas-codex.latinking26us.chatgpt.site/#courier-saas)
+
 ## Qué puedes ver
 
 - **VARPAL:** presentación de flujos de logística y enlaces a registro de casillero y calculadora públicos.
