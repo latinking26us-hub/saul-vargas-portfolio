@@ -1,5 +1,7 @@
 # Saúl Vargas — IA aplicada y automatización
 
+[English reviewer's guide: scope, setup and verification](docs/reviewer-guide.md).
+
 **Experiencia de negocio desde 2009. Tecnología para resolver tareas reales.**
 
 Soy Saúl Vargas, cofundador de VARPAL e instructor y voluntario de CERT en Florida. Desarrollo herramientas de logística, visión, voz y automatización a partir de necesidades que conozco de primera mano. Trabajo en español e inglés, con apoyo de Codex y Claude.
